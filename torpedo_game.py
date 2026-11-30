@@ -899,7 +899,7 @@ def run_game(rng, animations=True, auto_demo=False, debug_size=None):
             print('命中やレーダーの検証用です。通常モードとはルールが異なります。')
         else:
             print('6種類の艦種から2〜3隻を選んで9x9の海域に配置。敵艦隊の編成は公開、位置は秘密です。')
-        print(f'命中{COLORS["red"]}X{RESET} / 外れo / 至近弾{COLORS["yellow"]}?{RESET} {COLORS["gray"]}（周囲8マス以内に艦影あり）{RESET}')
+        print(f'命中{COLORS["red"]}X{RESET} / 外れo / 至近弾{COLORS["yellow"]}?{RESET} {COLORS["gray"]}（周囲のマスに艦影あり）{RESET}')
         # 戦艦選択
         player = Fleet(choose_fleet(size), size)
         # 戦艦の配置
